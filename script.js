@@ -173,6 +173,13 @@ document.addEventListener("DOMContentLoaded", () => {
     link.addEventListener("click", closeMobileNav);
   });
 
+  // Close mobile nav when clicking outside
+  mobileNav?.addEventListener("click", (e) => {
+    if (e.target === mobileNav) {
+      closeMobileNav();
+    }
+  });
+
   /* ---------- Active nav link on scroll ---------- */
   const sections = [
     "top",
